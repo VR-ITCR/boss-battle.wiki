@@ -1,0 +1,3 @@
+## Oculus Quest
+
+"The Oculus Quest is a virtual reality headset created by Oculus VR, a division of Facebook Inc. The device is fully standalone, features two, six degrees of freedom (6DOF) controllers, and runs on a Qualcomm Snapdragon 835 system on chip. On its May 21, 2019 launch it was priced at US$399 for the 64 GB version, and US$499 for the 128 GB version." [1]
