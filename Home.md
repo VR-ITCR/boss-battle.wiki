@@ -1,6 +1,10 @@
 ## Description
 
-The purpose of this project is to develop a simple game for the Oculus Quest to get familiarized with virtual reality app and game development
+Boss battle is a vr game developed in Unity for the Oculus Quest. The purpose of this project is to develop a simple game for the Oculus Quest to get familiarized with virtual reality app and game development.
+
+## Gameplay
+
+Protect yourself from the incoming attacks of fearful bosses who's sole purpose is to destroy you. Make sure to attack back with your powerful ancient magic. Draw the seal and invoke the weapon. Explore the different weapon combinations and choose your favorite.
 
 ## Oculus Quest
 
